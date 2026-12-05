@@ -24,7 +24,7 @@ hilt-androidx = "1.4.0"
 work = "2.12.0"
 
 # Ktor: the server (:server), and the app's client to it in :data (`ktor-client-*`, #38).
-ktor = "3.6.1"
+ktor = "3.6.2"
 hikari = "7.1.0"
 postgresql = "42.7.14"
 # The Flyway migration library, Redgate's open-source edition (Apache-2.0): `flyway-core` and its Postgres
